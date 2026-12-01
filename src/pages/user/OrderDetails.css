@@ -155,13 +155,6 @@
     border-radius: var(--fh-radius-lg) !important;
 }
 
-@media (min-width: 992px) {
-    .fh-order-details .row > .col-lg-4 > .fh-order-details-panel {
-        position: sticky;
-        top: 96px;
-    }
-}
-
 @media (max-width: 575.98px) {
     .fh-order-details {
         padding-top: 2rem !important;

@@ -1,6 +1,6 @@
 import PushNotificationPrompt from "../components/common/PushNotificationPrompt.js";
 import { useState } from "react";
-import { NavLink, Outlet, useLocation } from "react-router-dom";
+import { NavLink, Outlet } from "react-router-dom";
 import { useAppDispatch, useAppSelector } from "../store/hooks.js";
 import { logout } from "../store/slices/authSlice.js";
 import NotificationBell from "../components/common/NotificationBell.js";
@@ -9,17 +9,17 @@ function AdminLayout() {
     const dispatch = useAppDispatch();
     const user = useAppSelector((state) => state.auth.user);
     const [sidebarOpen, setSidebarOpen] = useState(false);
-    const location = useLocation();
+    // const location = useLocation();
 
-    const pageTitle = location.pathname.includes("/orders")
-        ? "Orders"
-        : location.pathname.includes("/menu/create")
-            ? "Create menu item"
-            : location.pathname.includes("/menu/edit")
-                ? "Edit menu item"
-                : location.pathname.includes("/menu")
-                    ? "Menu management"
-                    : "Dashboard";
+    // const pageTitle = location.pathname.includes("/orders")
+    //     ? "Orders"
+    //     : location.pathname.includes("/menu/create")
+    //         ? "Create menu item"
+    //         : location.pathname.includes("/menu/edit")
+    //             ? "Edit menu item"
+    //             : location.pathname.includes("/menu")
+    //                 ? "Menu management"
+    //                 : "Dashboard";
 
     const handleLogout = async () => {
         setSidebarOpen(false);
@@ -60,7 +60,6 @@ function AdminLayout() {
                             </div>
                             <div>
                                 <div className="admin-brand-name">FoodHub</div>
-                                <div className="admin-brand-caption">RESTAURANT ADMIN</div>
                             </div>
                         </NavLink>
 
@@ -113,7 +112,6 @@ function AdminLayout() {
                                 </button>
                                 <div className="admin-header-context">
                                     <span className="admin-header-context-label">Restaurant Admin</span>
-                                    <span className="admin-header-context-title">{pageTitle}</span>
                                 </div>
                             </div>
 
@@ -128,7 +126,6 @@ function AdminLayout() {
                                     </div>
                                     <div className="admin-header-user">
                                         <div className="admin-header-user-name">{user?.name || "Administrator"}</div>
-                                        <div className="admin-header-user-role">Restaurant Admin</div>
                                     </div>
                                 </div>
                             </div>

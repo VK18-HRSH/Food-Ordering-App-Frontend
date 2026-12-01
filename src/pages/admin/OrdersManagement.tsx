@@ -181,10 +181,36 @@ function OrdersManagement() {
                 <div className="card-body">
                     <div className="row g-3 align-items-end">
                         <div className="col-12 col-md-7">
-                            <label className="form-label" htmlFor="admin-order-search">
+                            {/* <label className="form-label" htmlFor="admin-order-search">
                                 Search orders
+                            </label> */}
+                            <label className="fh-menu-search w-100">
+                                <i className="bi bi-search" aria-hidden="true" />
+                                <span className="visually-hidden">Search menu</span>
+                                <input
+                                    type="search"
+                                    value={search}
+                                    placeholder="Search Order No. / Customer Name / Email..."
+                                    aria-label="Search dishes"
+                                    onChange={(event) => {
+                                        setSearch(event.target.value);
+                                        setCurrentPage(1);
+                                    }}
+                                />
+                                {search && (
+                                    <button
+                                        type="button"
+                                        aria-label="Clear search"
+                                        onClick={() => {
+                                            setSearch("");
+                                            setCurrentPage(1);
+                                        }}
+                                    >
+                                        <i className="bi bi-x-lg" aria-hidden="true" />
+                                    </button>
+                                )}
                             </label>
-                            <div className="input-group">
+                            {/* <div className="input-group">
                                 <span className="input-group-text bg-white" aria-hidden="true">
                                     <i className="bi bi-search" />
                                 </span>
@@ -199,12 +225,12 @@ function OrdersManagement() {
                                         setCurrentPage(1);
                                     }}
                                 />
-                            </div>
+                            </div> */}
                         </div>
                         <div className="col-12 col-sm-7 col-md-3">
-                            <label className="form-label" htmlFor="admin-order-status">
+                            {/* <label className="form-label" htmlFor="admin-order-status">
                                 Order status
-                            </label>
+                            </label> */}
                             <select
                                 id="admin-order-status"
                                 className="form-select"

@@ -24,15 +24,6 @@ function OrderReviewSection({ orderId, initialReview, }: OrderReviewSectionProps
     const [error, setError] = useState<string | null>(null);
     const [successMessage, setSuccessMessage] = useState<string | null>(null);
 
-    // useEffect(() => {
-    //     setReview(initialReview);
-    //     setRating(initialReview?.rating ?? 0);
-    //     setComment(initialReview?.comment ?? "");
-    //     setIsEditing(false);
-    //     setError(null);
-    //     setSuccessMessage(null);
-    // }, [orderId, initialReview]);
-
     const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
         event.preventDefault();
 
