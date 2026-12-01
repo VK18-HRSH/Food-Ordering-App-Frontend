@@ -79,27 +79,28 @@ function Cart() {
     return (
         <main className="fh-cart-page">
             <div className="container fh-cart-container">
-                <header className="fh-cart-header fh-cart-hero">
+            <header className="fh-cart-header fh-cart-hero">
                     <div>
-                        <Link to="/menu" className="fh-cart-continue-link">
-                            <i className="bi bi-arrow-left" aria-hidden="true" />
-                            Continue Shopping
-                        </Link>
-                        <div className="fh-cart-title-row">
-                            <span className="fh-cart-title-icon" aria-hidden="true">
-                                <i className="bi bi-cart3" />
-                            </span>
-                            <h1>Your Cart</h1>
-                        </div>
-                        <p>Take one last look at your delicious picks.</p>
+                    <Link to="/menu" className="fh-cart-continue-link">
+                        <i className="bi bi-arrow-left" aria-hidden="true" />
+                        Continue Shopping
+                    </Link>
+                    <span className="fh-cart-eyebrow">YOUR FOODHUB CART</span>
+                    <div className="fh-cart-title-row">
+                        <span className="fh-cart-title-icon" aria-hidden="true">
+                            <i className="bi bi-cart3" />
+                        </span>
+                        <h1>Your Cart</h1>
                     </div>
-                    <div className="fh-cart-hero-art" aria-hidden="true">
-                        <span className="fh-cart-hero-spark fh-cart-hero-spark--one">✳</span>
-                        <span className="fh-cart-hero-spark fh-cart-hero-spark--two">✦</span>
-                        <span className="fh-cart-hero-bag"><i className="bi bi-bag-heart" /></span>
-                        <span className="fh-cart-hero-food"><i className="bi bi-egg-fried" /></span>
-                    </div>
-                </header>
+                    <p>Take one last look at your delicious picks.</p>
+                </div>
+                <div className="fh-cart-hero-art" aria-hidden="true">
+                    <span className="fh-cart-hero-spark fh-cart-hero-spark--one">✳</span>
+                    <span className="fh-cart-hero-spark fh-cart-hero-spark--two">✦</span>
+                    <span className="fh-cart-hero-bag"><i className="bi bi-bag-heart" /></span>
+                    <span className="fh-cart-hero-food"><i className="bi bi-egg-fried" /></span>
+                </div>
+            </header>
 
                 <div className="fh-cart-layout">
                     <section className="fh-cart-items" aria-label="Items in your cart">
